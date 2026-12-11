@@ -12,7 +12,7 @@ This project aims to implement a GPU-accelerated implicit Material Point Method 
 
 [Milestone Report (PDF)](milestone_report.pdf)
 
-Final Report — Coming Soon
+[Final Report (PDF)](report.pdf)
 
 ## Implementation
 
